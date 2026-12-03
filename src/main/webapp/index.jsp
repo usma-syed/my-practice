@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Jenkins new Project</title>
+    <title>My Jenkins new Project1</title>
 </head>
 <body>
     <h1>Hello World!</h1>
